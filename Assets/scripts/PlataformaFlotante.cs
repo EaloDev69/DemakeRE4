@@ -1,0 +1,36 @@
+using UnityEngine;
+
+public class PlataformaFlotante : MonoBehaviour
+{
+    public Transform[] puntosMovimiento;
+
+    public float velocidad;
+
+    private int indiceActual = 0;
+
+    private Vector3 moverHacia;
+    
+    // Start is called once before the first execution of Update after the MonoBehaviour is created
+    void Start()
+    {
+    moverHacia = puntosMovimiento[indiceActual].position;    
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        this.transform.position = Vector3.MoveTowards(this.transform.position, moverHacia, velocidad * Time.deltaTime);
+        
+        if (Vector3.Distance(this.transform.position, moverHacia) < 0.2f)
+        {
+            indiceActual++;
+            if (indiceActual >= puntosMovimiento.Length)
+            {
+                indiceActual = 0;
+            }
+            moverHacia = puntosMovimiento[indiceActual].position;
+            
+        }
+            
+    }
+}
