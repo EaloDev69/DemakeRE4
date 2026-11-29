@@ -1,0 +1,387 @@
+fileFormatVersion: 2
+guid: aac004eb3ecf73f439a5f5139acf6c23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7880675012328609076
+    second: moneda-removebg-preview_0
+  - first:
+      213: 1907551087497054929
+    second: moneda-removebg-preview_1
+  - first:
+      213: 5480824027853435544
+    second: moneda-removebg-preview_2
+  - first:
+      213: 2024106310011617012
+    second: moneda-removebg-preview_3
+  - first:
+      213: -5537878324527411811
+    second: moneda-removebg-preview_4
+  - first:
+      213: -3207114194929360927
+    second: moneda-removebg-preview_5
+  - first:
+      213: 3749420382932521701
+    second: moneda-removebg-preview_6
+  - first:
+      213: 8582216110086367517
+    second: moneda-removebg-preview_7
+  - first:
+      213: 6460735368094969574
+    second: moneda-removebg-preview_8
+  - first:
+      213: -6814163207831362771
+    second: moneda-removebg-preview_9
+  - first:
+      213: 380680826249516280
+    second: moneda-removebg-preview_10
+  - first:
+      213: 921434017822940216
+    second: moneda-removebg-preview_11
+  - first:
+      213: -5527178718963150312
+    second: moneda-removebg-preview_12
+  - first:
+      213: 6028070996756194090
+    second: moneda-removebg-preview_13
+  - first:
+      213: 8370386917757686406
+    second: moneda-removebg-preview_14
+  - first:
+      213: -6634376961483565344
+    second: moneda-removebg-preview_15
+  - first:
+      213: 5844711698205505429
+    second: moneda-removebg-preview_16
+  - first:
+      213: 5201902613856098823
+    second: moneda-removebg-preview_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: moneda-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 150
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef5f19b1aa0e73d0800000000000000
+      internalID: -3207114194929360927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 150
+        width: 91
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e25d4619fd980430800000000000000
+      internalID: 3749420382932521701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 150
+        width: 83
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d192553e4182a1770800000000000000
+      internalID: 8582216110086367517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 150
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee6a1b369429a950800000000000000
+      internalID: 6460735368094969574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 17
+        width: 22
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23ec7a22a208a350800000000000000
+      internalID: 6028070996756194090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 16
+        width: 69
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6821681bd86992470800000000000000
+      internalID: 8370386917757686406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 17
+        width: 83
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e69cb0dd45fde3a0800000000000000
+      internalID: -6634376961483565344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 17
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597fb1aa2569c1150800000000000000
+      internalID: 5844711698205505429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: moneda-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 17
+        width: 90
+        height: 93
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a911fcdded03840800000000000000
+      internalID: 5201902613856098823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: cc2cdfdb87f85fb45aaefd5c6fb3ac0f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      moneda-removebg-preview_0: -7880675012328609076
+      moneda-removebg-preview_1: 1907551087497054929
+      moneda-removebg-preview_10: 380680826249516280
+      moneda-removebg-preview_11: 921434017822940216
+      moneda-removebg-preview_12: -5527178718963150312
+      moneda-removebg-preview_13: 6028070996756194090
+      moneda-removebg-preview_14: 8370386917757686406
+      moneda-removebg-preview_15: -6634376961483565344
+      moneda-removebg-preview_16: 5844711698205505429
+      moneda-removebg-preview_17: 5201902613856098823
+      moneda-removebg-preview_2: 5480824027853435544
+      moneda-removebg-preview_3: 2024106310011617012
+      moneda-removebg-preview_4: -5537878324527411811
+      moneda-removebg-preview_5: -3207114194929360927
+      moneda-removebg-preview_6: 3749420382932521701
+      moneda-removebg-preview_7: 8582216110086367517
+      moneda-removebg-preview_8: 6460735368094969574
+      moneda-removebg-preview_9: -6814163207831362771
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

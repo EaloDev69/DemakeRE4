@@ -1,0 +1,633 @@
+fileFormatVersion: 2
+guid: 5a2eca30cb0395a44ba505d45a1880c1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3530508802767218501
+    second: sprites enemigos_0
+  - first:
+      213: -1259240357731820186
+    second: sprites enemigos_1
+  - first:
+      213: -2218506519781517222
+    second: sprites enemigos_2
+  - first:
+      213: 8230272290503496115
+    second: sprites enemigos_3
+  - first:
+      213: 1783740159476970170
+    second: sprites enemigos_4
+  - first:
+      213: 5081721850139036204
+    second: sprites enemigos_5
+  - first:
+      213: -6380680239932477459
+    second: sprites enemigos_6
+  - first:
+      213: 447446176252765778
+    second: sprites enemigos_7
+  - first:
+      213: -6092553528711905001
+    second: sprites enemigos_8
+  - first:
+      213: 7060688691478426665
+    second: sprites enemigos_9
+  - first:
+      213: -5824872472416205624
+    second: sprites enemigos_10
+  - first:
+      213: -3683658584722118522
+    second: sprites enemigos_11
+  - first:
+      213: 4363516255294942225
+    second: sprites enemigos_12
+  - first:
+      213: 4726013088417020441
+    second: sprites enemigos_13
+  - first:
+      213: 5236900400588401667
+    second: sprites enemigos_14
+  - first:
+      213: -1885367365502842052
+    second: sprites enemigos_15
+  - first:
+      213: -7375772526554221381
+    second: sprites enemigos_16
+  - first:
+      213: -3177306249060460616
+    second: sprites enemigos_17
+  - first:
+      213: -3614710314956915165
+    second: sprites enemigos_18
+  - first:
+      213: -5799059768810254359
+    second: sprites enemigos_19
+  - first:
+      213: -5810376535975456191
+    second: sprites enemigos_20
+  - first:
+      213: 4997154191492455357
+    second: sprites enemigos_21
+  - first:
+      213: 5504794110239955129
+    second: sprites enemigos_22
+  - first:
+      213: 8140634280368356832
+    second: sprites enemigos_23
+  - first:
+      213: 7033000439084818935
+    second: sprites enemigos_24
+  - first:
+      213: -8036385403321966297
+    second: sprites enemigos_25
+  - first:
+      213: 4617246670308074274
+    second: sprites enemigos_26
+  - first:
+      213: -4416777261831233973
+    second: sprites enemigos_27
+  - first:
+      213: 6953492097280828914
+    second: sprites enemigos_28
+  - first:
+      213: 8416088478071950635
+    second: sprites enemigos_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sprites enemigos_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 175
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5476459fc03eef030800000000000000
+      internalID: 3530508802767218501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 202
+        width: 16
+        height: 10
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d1f8ef097468ee0800000000000000
+      internalID: -1259240357731820186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 203
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a58d88c03184631e0800000000000000
+      internalID: -2218506519781517222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_4
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 108
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab23931793e11c810800000000000000
+      internalID: 1783740159476970170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_5
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 107
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ac0ec3917e58640800000000000000
+      internalID: 5081721850139036204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_6
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 107
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: def6879c0254377a0800000000000000
+      internalID: -6380680239932477459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_7
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 107
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25627a73de5a53600800000000000000
+      internalID: 447446176252765778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_8
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 107
+        width: 46
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 711031a68d6e27ba0800000000000000
+      internalID: -6092553528711905001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_9
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 107
+        width: 50
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924703da4fa9cf160800000000000000
+      internalID: 7060688691478426665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_10
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 107
+        width: 49
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c44eab0955e92fa0800000000000000
+      internalID: -5824872472416205624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_11
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 56
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 688e1d7b80401ecc0800000000000000
+      internalID: -3683658584722118522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_12
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 56
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c6f705ae25e8c30800000000000000
+      internalID: 4363516255294942225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_13
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 56
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a71fa4ddb269140800000000000000
+      internalID: 4726013088417020441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_25
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 8
+        width: 22
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7212cd4ed06097090800000000000000
+      internalID: -8036385403321966297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_26
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 9
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22361182261c31040800000000000000
+      internalID: 4617246670308074274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_27
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 9
+        width: 28
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4ed6804b7474b2c0800000000000000
+      internalID: -4416777261831233973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_28
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 8
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f5e8e6a834cf7060800000000000000
+      internalID: 6953492097280828914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sprites enemigos_29
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 8
+        width: 37
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d8cb561e3fbc470800000000000000
+      internalID: 8416088478071950635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2dd75da1533b3fa4ba045a68da153b49
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sprites enemigos_0: 3530508802767218501
+      sprites enemigos_1: -1259240357731820186
+      sprites enemigos_10: -5824872472416205624
+      sprites enemigos_11: -3683658584722118522
+      sprites enemigos_12: 4363516255294942225
+      sprites enemigos_13: 4726013088417020441
+      sprites enemigos_14: 5236900400588401667
+      sprites enemigos_15: -1885367365502842052
+      sprites enemigos_16: -7375772526554221381
+      sprites enemigos_17: -3177306249060460616
+      sprites enemigos_18: -3614710314956915165
+      sprites enemigos_19: -5799059768810254359
+      sprites enemigos_2: -2218506519781517222
+      sprites enemigos_20: -5810376535975456191
+      sprites enemigos_21: 4997154191492455357
+      sprites enemigos_22: 5504794110239955129
+      sprites enemigos_23: 8140634280368356832
+      sprites enemigos_24: 7033000439084818935
+      sprites enemigos_25: -8036385403321966297
+      sprites enemigos_26: 4617246670308074274
+      sprites enemigos_27: -4416777261831233973
+      sprites enemigos_28: 6953492097280828914
+      sprites enemigos_29: 8416088478071950635
+      sprites enemigos_3: 8230272290503496115
+      sprites enemigos_4: 1783740159476970170
+      sprites enemigos_5: 5081721850139036204
+      sprites enemigos_6: -6380680239932477459
+      sprites enemigos_7: 447446176252765778
+      sprites enemigos_8: -6092553528711905001
+      sprites enemigos_9: 7060688691478426665
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1185 @@
+fileFormatVersion: 2
+guid: 8966e77f46b2c044daa55816a5aec2e4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4338025397753196487
+    second: leon_s10_0
+  - first:
+      213: 5231745258513953309
+    second: leon_s10_1
+  - first:
+      213: -2540772771867677002
+    second: leon_s10_2
+  - first:
+      213: 4601177744178078597
+    second: leon_s10_3
+  - first:
+      213: 3169195010587328106
+    second: leon_s10_4
+  - first:
+      213: 8323391989943463795
+    second: leon_s10_5
+  - first:
+      213: -2532032688472659199
+    second: leon_s10_6
+  - first:
+      213: 2928422358457404653
+    second: leon_s10_7
+  - first:
+      213: 3462328712434488580
+    second: leon_s10_8
+  - first:
+      213: 6656364053615042777
+    second: leon_s10_9
+  - first:
+      213: -7706243254355238195
+    second: leon_s10_10
+  - first:
+      213: 4379239702543989344
+    second: leon_s10_11
+  - first:
+      213: -6203911554220974833
+    second: leon_s10_12
+  - first:
+      213: -6848200433094294289
+    second: leon_s10_13
+  - first:
+      213: -4935810000919291475
+    second: leon_s10_14
+  - first:
+      213: 4818158497900334016
+    second: leon_s10_15
+  - first:
+      213: -3391078242050290478
+    second: leon_s10_16
+  - first:
+      213: -8050062981609235802
+    second: leon_s10_17
+  - first:
+      213: 6186445859220897512
+    second: leon_s10_18
+  - first:
+      213: 5200770869318445065
+    second: leon_s10_19
+  - first:
+      213: 3303392367714927660
+    second: leon_s10_20
+  - first:
+      213: -6351413793552733066
+    second: leon_s10_21
+  - first:
+      213: -1670134955430740854
+    second: leon_s10_22
+  - first:
+      213: 3000171650911796061
+    second: leon_s10_23
+  - first:
+      213: -5983890606564299287
+    second: leon_s10_24
+  - first:
+      213: 6461448834091276489
+    second: leon_s10_25
+  - first:
+      213: 6272412673032386440
+    second: leon_s10_26
+  - first:
+      213: -7480088244649640554
+    second: leon_s10_27
+  - first:
+      213: -5102506400045333245
+    second: leon_s10_28
+  - first:
+      213: -5492576479900438857
+    second: leon_s10_29
+  - first:
+      213: 6986925585155701755
+    second: leon_s10_30
+  - first:
+      213: -3293737040216773818
+    second: leon_s10_31
+  - first:
+      213: -4965998192221980984
+    second: leon_s10_32
+  - first:
+      213: 3293603450023172900
+    second: leon_s10_33
+  - first:
+      213: 3132617528991815492
+    second: leon_s10_34
+  - first:
+      213: -516932930574451275
+    second: leon_s10_35
+  - first:
+      213: 4501539978869263430
+    second: leon_s10_36
+  - first:
+      213: -2050312547957435885
+    second: leon_s10_37
+  - first:
+      213: 8547093442728243652
+    second: leon_s10_38
+  - first:
+      213: 8531028761366989513
+    second: leon_s10_39
+  - first:
+      213: -3401092071486419853
+    second: leon_s10_40
+  - first:
+      213: 1145313361672189839
+    second: leon_s10_41
+  - first:
+      213: -4847320032646733054
+    second: leon_s10_42
+  - first:
+      213: -335456933326201627
+    second: leon_s10_43
+  - first:
+      213: -8961695188690662836
+    second: leon_s10_44
+  - first:
+      213: 3369759882275399902
+    second: leon_s10_45
+  - first:
+      213: -8847276528636418566
+    second: leon_s10_46
+  - first:
+      213: 2668835430294849494
+    second: leon_s10_47
+  - first:
+      213: -1139187614640696370
+    second: leon_s10_48
+  - first:
+      213: -1976939940631225539
+    second: leon_s10_49
+  - first:
+      213: 3489227183507592890
+    second: leon_s10_50
+  - first:
+      213: -5124645180946791795
+    second: leon_s10_51
+  - first:
+      213: 7817824149897101884
+    second: leon_s10_52
+  - first:
+      213: 8423739278162732121
+    second: leon_s10_53
+  - first:
+      213: 8731552105937147673
+    second: leon_s10_54
+  - first:
+      213: 7838806541652087005
+    second: leon_s10_55
+  - first:
+      213: 3044413753791960248
+    second: leon_s10_56
+  - first:
+      213: 7802880490985645175
+    second: leon_s10_57
+  - first:
+      213: -8381995746551271157
+    second: leon_s10_58
+  - first:
+      213: -2075744169287488080
+    second: leon_s10_59
+  - first:
+      213: 646971663746200718
+    second: leon_s10_60
+  - first:
+      213: 5180421656515420635
+    second: leon_s10_61
+  - first:
+      213: 3202884134933241208
+    second: leon_s10_62
+  - first:
+      213: -3692423770300573267
+    second: leon_s10_63
+  - first:
+      213: 2366954976396045908
+    second: leon_s10_64
+  - first:
+      213: -5754177203684744176
+    second: leon_s10_65
+  - first:
+      213: -8092893854287167394
+    second: leon_s10_66
+  - first:
+      213: -1975307437321595996
+    second: leon_s10_67
+  - first:
+      213: -3578309002920768438
+    second: leon_s10_68
+  - first:
+      213: 3689412282279439653
+    second: leon_s10_69
+  - first:
+      213: 7239404535705039165
+    second: leon_s10_70
+  - first:
+      213: -7069109046680353206
+    second: leon_s10_71
+  - first:
+      213: -4807812646012326353
+    second: leon_s10_72
+  - first:
+      213: -65351784882671098
+    second: leon_s10_73
+  - first:
+      213: 3627037559379723869
+    second: leon_s10_74
+  - first:
+      213: 7659420409524527548
+    second: leon_s10_75
+  - first:
+      213: -5400756179084861368
+    second: leon_s10_76
+  - first:
+      213: 401293235525322861
+    second: leon_s10_77
+  - first:
+      213: 492824937922378753
+    second: leon_s10_78
+  - first:
+      213: -6774828421130581911
+    second: leon_s10_79
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: leon_s10_0
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 531
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfa3bb8d13c33c30800000000000000
+      internalID: 4338025397753196487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_1
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 531
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d12fe09f794ea9840800000000000000
+      internalID: 5231745258513953309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_2
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 531
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bea7d520ac5dbcd0800000000000000
+      internalID: -2540772771867677002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_3
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 532
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583ea2eb7caaadf30800000000000000
+      internalID: 4601177744178078597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_4
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 532
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e7ffd221e3bfb20800000000000000
+      internalID: 3169195010587328106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_10
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 477
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2e76fe69ced0590800000000000000
+      internalID: -7706243254355238195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_11
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 477
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06afb68ae4f26cc30800000000000000
+      internalID: 4379239702543989344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_12
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 477
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0d97b8af4747e9a0800000000000000
+      internalID: -6203911554220974833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_13
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 478
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe40dba4dfd46f0a0800000000000000
+      internalID: -6848200433094294289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_14
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 478
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da9926884fa708bb0800000000000000
+      internalID: -4935810000919291475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_20
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 425
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2482673bd108dd20800000000000000
+      internalID: 3303392367714927660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_21
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 425
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67ce5c55ece3bd7a0800000000000000
+      internalID: -6351413793552733066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_22
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 425
+        width: 29
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8c76965b1d72d8e0800000000000000
+      internalID: -1670134955430740854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_23
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 426
+        width: 29
+        height: 42
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b7bcd8830c2a920800000000000000
+      internalID: 3000171650911796061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_24
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 426
+        width: 31
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed20f48233f4fca0800000000000000
+      internalID: -5983890606564299287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_30
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 380
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfb3b472dcb86f060800000000000000
+      internalID: 6986925585155701755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_31
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 380
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64b2556ec9b4a42d0800000000000000
+      internalID: -3293737040216773818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_32
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 333
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c6706584fa351bb0800000000000000
+      internalID: -4965998192221980984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_33
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 333
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42bd1a533ea35bd20800000000000000
+      internalID: 3293603450023172900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_34
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 278
+        width: 36
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44718b89b0b497b20800000000000000
+      internalID: 3132617528991815492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 278
+        width: 31
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bd786c0d3c73d8f0800000000000000
+      internalID: -516932930574451275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_36
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 229
+        width: 42
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cc8b6b2cea87e30800000000000000
+      internalID: 4501539978869263430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_37
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 226
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3129874c993db83e0800000000000000
+      internalID: -2050312547957435885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 178
+        width: 39
+        height: 45
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c133e3a3306d9670800000000000000
+      internalID: 8547093442728243652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_39
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 181
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ca8be9857d446670800000000000000
+      internalID: 8531028761366989513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_40
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 133
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37c87aed7c4ecc0d0800000000000000
+      internalID: -3401092071486419853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_41
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 134
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f87bafe2f68f4ef00800000000000000
+      internalID: 1145313361672189839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_42
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 74
+        width: 24
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203e47dcc1cdabcb0800000000000000
+      internalID: -4847320032646733054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_43
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 74
+        width: 23
+        height: 44
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec56ab42b7385bf0800000000000000
+      internalID: -335456933326201627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_44
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 74
+        width: 45
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a04ccf4b9a1a380800000000000000
+      internalID: -8961695188690662836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_45
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 74
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed8236952cac3ce20800000000000000
+      internalID: 3369759882275399902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_46
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 74
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af5a9f04fd8283580800000000000000
+      internalID: -8847276528636418566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_47
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 74
+        width: 41
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d783ba0fab990520800000000000000
+      internalID: 2668835430294849494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: leon_s10_48
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 74
+        width: 35
+        height: 40
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec311d076eac030f0800000000000000
+      internalID: -1139187614640696370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 33108d6d3a88c9e45bb5d7255942856d
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      leon_s10_0: 4338025397753196487
+      leon_s10_1: 5231745258513953309
+      leon_s10_10: -7706243254355238195
+      leon_s10_11: 4379239702543989344
+      leon_s10_12: -6203911554220974833
+      leon_s10_13: -6848200433094294289
+      leon_s10_14: -4935810000919291475
+      leon_s10_15: 4818158497900334016
+      leon_s10_16: -3391078242050290478
+      leon_s10_17: -8050062981609235802
+      leon_s10_18: 6186445859220897512
+      leon_s10_19: 5200770869318445065
+      leon_s10_2: -2540772771867677002
+      leon_s10_20: 3303392367714927660
+      leon_s10_21: -6351413793552733066
+      leon_s10_22: -1670134955430740854
+      leon_s10_23: 3000171650911796061
+      leon_s10_24: -5983890606564299287
+      leon_s10_25: 6461448834091276489
+      leon_s10_26: 6272412673032386440
+      leon_s10_27: -7480088244649640554
+      leon_s10_28: -5102506400045333245
+      leon_s10_29: -5492576479900438857
+      leon_s10_3: 4601177744178078597
+      leon_s10_30: 6986925585155701755
+      leon_s10_31: -3293737040216773818
+      leon_s10_32: -4965998192221980984
+      leon_s10_33: 3293603450023172900
+      leon_s10_34: 3132617528991815492
+      leon_s10_35: -516932930574451275
+      leon_s10_36: 4501539978869263430
+      leon_s10_37: -2050312547957435885
+      leon_s10_38: 8547093442728243652
+      leon_s10_39: 8531028761366989513
+      leon_s10_4: 3169195010587328106
+      leon_s10_40: -3401092071486419853
+      leon_s10_41: 1145313361672189839
+      leon_s10_42: -4847320032646733054
+      leon_s10_43: -335456933326201627
+      leon_s10_44: -8961695188690662836
+      leon_s10_45: 3369759882275399902
+      leon_s10_46: -8847276528636418566
+      leon_s10_47: 2668835430294849494
+      leon_s10_48: -1139187614640696370
+      leon_s10_49: -1976939940631225539
+      leon_s10_5: 8323391989943463795
+      leon_s10_50: 3489227183507592890
+      leon_s10_51: -5124645180946791795
+      leon_s10_52: 7817824149897101884
+      leon_s10_53: 8423739278162732121
+      leon_s10_54: 8731552105937147673
+      leon_s10_55: 7838806541652087005
+      leon_s10_56: 3044413753791960248
+      leon_s10_57: 7802880490985645175
+      leon_s10_58: -8381995746551271157
+      leon_s10_59: -2075744169287488080
+      leon_s10_6: -2532032688472659199
+      leon_s10_60: 646971663746200718
+      leon_s10_61: 5180421656515420635
+      leon_s10_62: 3202884134933241208
+      leon_s10_63: -3692423770300573267
+      leon_s10_64: 2366954976396045908
+      leon_s10_65: -5754177203684744176
+      leon_s10_66: -8092893854287167394
+      leon_s10_67: -1975307437321595996
+      leon_s10_68: -3578309002920768438
+      leon_s10_69: 3689412282279439653
+      leon_s10_7: 2928422358457404653
+      leon_s10_70: 7239404535705039165
+      leon_s10_71: -7069109046680353206
+      leon_s10_72: -4807812646012326353
+      leon_s10_73: -65351784882671098
+      leon_s10_74: 3627037559379723869
+      leon_s10_75: 7659420409524527548
+      leon_s10_76: -5400756179084861368
+      leon_s10_77: 401293235525322861
+      leon_s10_78: 492824937922378753
+      leon_s10_79: -6774828421130581911
+      leon_s10_8: 3462328712434488580
+      leon_s10_9: 6656364053615042777
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
